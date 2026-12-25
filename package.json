@@ -5,8 +5,7 @@
     "start": "eleventy --serve --quiet",
     "build": "rm -rf dist && eleventy",
     "test": "npm run editorconfig",
-    "editorconfig": "editorconfig-checker",
-    "deploy": "rsync --archive --verbose --compress --delete --delete-excluded --exclude '.DS_Store' --copy-links ./dist/ deploy@f-word.dev:/opt/sites/f-word.dev/public/"
+    "editorconfig": "editorconfig-checker"
   },
   "engines": {
     "node": ">=24"

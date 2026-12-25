@@ -1,8 +1,5 @@
 # The F-Word
 
-[![EditorConfig](https://github.com/fword-dev/f-word.dev/actions/workflows/editorconfig.yml/badge.svg)](https://github.com/fword-dev/f-word.dev/actions/workflows/editorconfig.yml)
-[![HTML](https://github.com/fword-dev/f-word.dev/actions/workflows/html.yml/badge.svg)](https://github.com/fword-dev/f-word.dev/actions/workflows/html.yml)
-
 Frontend podcast by Bruce Lawson and Vadim Makeev about the magical and glamorous world of web standards, browsers and everything in between.
 
 ## Development
@@ -13,10 +10,7 @@ Frontend podcast by Bruce Lawson and Vadim Makeev about the magical and glamorou
 
 ## Deploy
 
-1. Run `npm run build` to build.
-2. Run `npm run deploy` to deploy.
-
-Deploy requires SSH access to the server.
+The site is hosted on [GitHub Pages](https://pepelsbey.github.io/f-word/). To deploy, run the “Pages” workflow from the Actions tab.
 
 ---
 Licensed under [CC BY-NC-ND 4.0](LICENSE.md),

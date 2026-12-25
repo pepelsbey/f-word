@@ -17,11 +17,11 @@
   },
   "copyright": "CC BY-NC-ND 4.0",
   "paths": {
-    "site": "https://f-word.dev/",
-    "feed": "https://f-word.dev/feed/",
-    "audio": "https://f-word.dev/episodes/",
-    "cover": "https://f-word.dev/images/cover.png",
-    "social": "https://f-word.dev/images/social.png",
+    "site": "https://pepelsbey.github.io/f-word/",
+    "feed": "https://pepelsbey.github.io/f-word/feed/",
+    "audio": "https://pepelsbey.github.io/f-word/episodes/",
+    "cover": "https://pepelsbey.github.io/f-word/images/cover.png",
+    "social": "https://pepelsbey.github.io/f-word/images/social.png",
     "file": "src/episodes/"
   }
 }

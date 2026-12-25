@@ -1,7 +1,7 @@
 {
   "name": "The F-Word",
   "lang": "en",
-  "start_url": "/",
+  "start_url": ".",
   "display": "browser",
   "orientation": "any",
   "theme_color": "#ff69b4",

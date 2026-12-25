@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { HtmlBasePlugin } from '@11ty/eleventy';
 import * as esbuild from 'esbuild';
 import htmlmin from 'html-minifier';
 import MarkdownIt from 'markdown-it';
@@ -13,6 +14,10 @@ import packageJson from './package.json' with { type: 'json' };
 const markdown = new MarkdownIt({ html: true });
 
 export default (config) => {
+    // Rewrite root-relative URLs for the path prefix
+
+    config.addPlugin(HtmlBasePlugin);
+
     // Audio Data Filters
 
     config.addFilter('length', (path) => {
@@ -160,6 +165,7 @@ export default (config) => {
     // Config
 
     return {
+        pathPrefix: '/f-word/',
         dir: {
             input: 'src',
             output: 'dist',

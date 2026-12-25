@@ -13,6 +13,7 @@ permalink: feed/index.xml
 
     <atom:link href="{{ global.domain }}/feed/" rel="self" type="application/rss+xml"/>
 
+    <itunes:new-feed-url>{{ data.paths.feed }}</itunes:new-feed-url>
     <itunes:subtitle>{{ data.subtitle }}</itunes:subtitle>
     <itunes:type>{{ data.type }}</itunes:type>
     <itunes:author>{{ global.authors | join(', ') }}</itunes:author>
@@ -55,7 +56,7 @@ permalink: feed/index.xml
         <pubDate>{{ episode.date.toUTCString() }}</pubDate>
         <description><![CDATA[{{ description | htmlmin | safe }}]]></description>
 
-        <guid isPermaLink="true">{{ fileUrl | trim }}</guid>
+        <guid isPermaLink="false">https://f-word.dev/episodes/{{ episode.data.number }}/audio.mp3</guid>
         <enclosure type="audio/mpeg" url="{{ fileUrl | trim }}" length="{{ filePath | trim | length }}"/>
 
         <itunes:episode>{{ episode.data.number }}</itunes:episode>
